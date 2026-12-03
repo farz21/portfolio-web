@@ -1,6 +1,6 @@
 export default function Hero({ texts, lang }) {
   // Link del CV según idioma
-  const cvLink = lang === "es" ? "https://drive.google.com/file/d/1jDmWud0j4bowMUsdir2xdZR3eblop1tC/view?usp=drive_link" : "https://drive.google.com/file/d/1y5Lw-hCD_P9exV5fbKRIlom9bjk5bXlX/view?usp=drive_link";
+  const cvLink = lang === "es" ? "https://drive.google.com/file/d/1bRZCE7_O7C4SCM3G-Zujbei1b59O98q1/view?usp=sharing" : "https://drive.google.com/file/d/1y5Lw-hCD_P9exV5fbKRIlom9bjk5bXlX/view?usp=drive_link";
 
   return (
     <section
